@@ -1376,5 +1376,298 @@
         "minutes": 2
       }
     ]
+  },
+  {
+    "id": "NqRZRXC4Wk1jun45",
+    "date": "2026-11-28",
+    "opponent": "Kraken Beers",
+    "gf": 0,
+    "ga": 11,
+    "result": "L",
+    "ot": false,
+    "clockDirection": "remaining",
+    "periods": [
+      {
+        "name": "1st",
+        "durationSeconds": 780.0,
+        "shotsHome": 16,
+        "shotsAway": 26,
+        "goalsHome": 0,
+        "goalsAway": 4
+      },
+      {
+        "name": "2nd",
+        "durationSeconds": 780.0,
+        "shotsHome": 0,
+        "shotsAway": 4,
+        "goalsHome": 0,
+        "goalsAway": 4
+      },
+      {
+        "name": "3rd",
+        "durationSeconds": 780.0,
+        "shotsHome": 4,
+        "shotsAway": 11,
+        "goalsHome": 0,
+        "goalsAway": 3
+      }
+    ],
+    "goals": [
+      {
+        "period": "1st",
+        "time": "00:12:31",
+        "team": "Kraken Beers",
+        "scorer": "Ryan Graves",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:08:58",
+        "team": "Kraken Beers",
+        "scorer": "Jordan Garay",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:04:13",
+        "team": "Kraken Beers",
+        "scorer": "Gianluca Ciampi",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:03:41",
+        "team": "Kraken Beers",
+        "scorer": "Chris Ciampi",
+        "assists": []
+      },
+      {
+        "period": "2nd",
+        "time": "00:11:41",
+        "team": "Kraken Beers",
+        "scorer": "Andrew Filipek",
+        "assists": [
+          "Jack McColl"
+        ]
+      },
+      {
+        "period": "2nd",
+        "time": "00:07:31",
+        "team": "Kraken Beers",
+        "scorer": "Jordan Dhaliwal",
+        "assists": [
+          "Chris Ciampi"
+        ]
+      },
+      {
+        "period": "2nd",
+        "time": "00:04:44",
+        "team": "Kraken Beers",
+        "scorer": "Jordan Garay",
+        "assists": [
+          "Denis Chsherbachuk"
+        ]
+      },
+      {
+        "period": "2nd",
+        "time": "00:03:54",
+        "team": "Kraken Beers",
+        "scorer": "Tyler Dhaliwal",
+        "assists": []
+      },
+      {
+        "period": "3rd",
+        "time": "00:12:16",
+        "team": "Kraken Beers",
+        "scorer": "Jack McColl",
+        "assists": []
+      },
+      {
+        "period": "3rd",
+        "time": "00:04:03",
+        "team": "Kraken Beers",
+        "scorer": "Andrew Filipek",
+        "assists": []
+      },
+      {
+        "period": "3rd",
+        "time": "00:01:48",
+        "team": "Kraken Beers",
+        "scorer": "Jack McColl",
+        "assists": [
+          "Jordan Dhaliwal"
+        ]
+      }
+    ],
+    "penalties": [
+      {
+        "period": "3rd",
+        "time": "00:00:33",
+        "team": "Knights",
+        "player": "Sebastian Silley",
+        "type": "Cross-Chk",
+        "severity": "Dbl Minor",
+        "minutes": 2
+      }
+    ]
+  },
+  {
+    "id": "uK4lduxhXkZAhV0B",
+    "date": "2026-12-06",
+    "opponent": "Eatery Wings",
+    "gf": 4,
+    "ga": 8,
+    "result": "L",
+    "ot": false,
+    "clockDirection": "remaining",
+    "periods": [
+      {
+        "name": "1st",
+        "durationSeconds": 780.0,
+        "shotsHome": 17,
+        "shotsAway": 12,
+        "goalsHome": 4,
+        "goalsAway": 1
+      },
+      {
+        "name": "2nd",
+        "durationSeconds": 780.0,
+        "shotsHome": 11,
+        "shotsAway": 8,
+        "goalsHome": 2,
+        "goalsAway": 0
+      },
+      {
+        "name": "3rd",
+        "durationSeconds": 780.0,
+        "shotsHome": 11,
+        "shotsAway": 14,
+        "goalsHome": 2,
+        "goalsAway": 3
+      }
+    ],
+    "goals": [
+      {
+        "period": "1st",
+        "time": "00:08:47",
+        "team": "Eatery Wings",
+        "scorer": "Dean Waisman",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:06:52",
+        "team": "Knights",
+        "scorer": "Mike Kari",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:05:06",
+        "team": "Eatery Wings",
+        "scorer": "Jeff Gordon",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:02:09",
+        "team": "Eatery Wings",
+        "scorer": "Cam Russell",
+        "assists": []
+      },
+      {
+        "period": "1st",
+        "time": "00:00:56",
+        "team": "Eatery Wings",
+        "scorer": "Jeff Gordon",
+        "assists": []
+      },
+      {
+        "period": "2nd",
+        "time": "00:11:05",
+        "team": "Eatery Wings",
+        "scorer": "Cam Russell",
+        "assists": [
+          "Dean Waisman"
+        ]
+      },
+      {
+        "period": "2nd",
+        "time": "00:10:36",
+        "team": "Eatery Wings",
+        "scorer": "Cam Russell",
+        "assists": []
+      },
+      {
+        "period": "3rd",
+        "time": "00:10:07",
+        "team": "Knights",
+        "scorer": "Mike Kari",
+        "assists": [
+          "James Deady"
+        ]
+      },
+      {
+        "period": "3rd",
+        "time": "00:08:46",
+        "team": "Knights",
+        "scorer": "Mike Kari",
+        "assists": []
+      },
+      {
+        "period": "3rd",
+        "time": "00:08:25",
+        "team": "Knights",
+        "scorer": "Kelsey Regan",
+        "assists": [
+          "Nathaniel Stuart"
+        ]
+      },
+      {
+        "period": "3rd",
+        "time": "00:07:59",
+        "team": "Eatery Wings",
+        "scorer": "Jeff Gordon",
+        "assists": [
+          "Cam Russell"
+        ]
+      },
+      {
+        "period": "3rd",
+        "time": "00:00:34",
+        "team": "Eatery Wings",
+        "scorer": "Cam Russell",
+        "assists": []
+      }
+    ],
+    "penalties": [
+      {
+        "period": "1st",
+        "time": "00:06:52",
+        "team": "Knights",
+        "player": "Mike Kari",
+        "type": "Unsport",
+        "severity": "Minor",
+        "minutes": 2
+      },
+      {
+        "period": "3rd",
+        "time": "00:06:19",
+        "team": "Eatery Wings",
+        "player": "Trevor Murchison",
+        "type": "Slashing",
+        "severity": "Dbl Minor",
+        "minutes": 2
+      },
+      {
+        "period": "3rd",
+        "time": "00:02:44",
+        "team": "Knights",
+        "player": "Oren Darel",
+        "type": "Slashing",
+        "severity": "Dbl Minor",
+        "minutes": 2
+      }
+    ]
   }
 ]

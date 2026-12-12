@@ -40,5 +40,19 @@
     "source": "SportNinja finalized scoring timeline and active game roster",
     "goalieMinutes": "39 minutes from recorded regulation periods; one active goalie and no goalie changes",
     "reconciliation": "Added once to the previously verified eight-game totals. Reconcile with official season totals on the next authenticated refresh; preserve the September 26 correction while that game remains unfinalized."
+  },
+  {
+    "gameId": "NqRZRXC4Wk1jun45",
+    "reason": "Finalized game added from public timeline, continuing the scoring-summary refresh",
+    "source": "SportNinja finalized scoring timeline and active game roster",
+    "goalieMinutes": "39 minutes from recorded regulation periods; one active goalie and no goalie changes",
+    "reconciliation": "Added once to the previous 9 games. Reconcile with official season totals on the next authenticated refresh. Preserve the September 26 correction and exclude the unfinalized December 3 game."
+  },
+  {
+    "gameId": "uK4lduxhXkZAhV0B",
+    "reason": "Finalized game added from public timeline, continuing the scoring-summary refresh",
+    "source": "SportNinja finalized scoring timeline and active game roster",
+    "goalieMinutes": "39 minutes from recorded regulation periods; one active goalie and no goalie changes",
+    "reconciliation": "Added once to the previous 10 games. Reconcile with official season totals on the next authenticated refresh. Preserve the September 26 correction and exclude the unfinalized December 3 game."
   }
 ]
